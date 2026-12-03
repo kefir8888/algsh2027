@@ -1,0 +1,31 @@
+# Algorithms SHAD Helper (Winter 2026 - Spring 2027)
+
+Repository for the course on algorithms and data structures.
+
+Author: Ilya Osokin.
+
+## Materials
+
+The repository is updated according to the course flow. Here you can find the following parts of the course:
+
+- [Home Assignments](/home_assignments)
+- [Lectures](/lectures/)
+
+There are additional resources:
+
+- [Google Classroom](https://classroom.google.com/c/OTAxOTgxNDk1NzUz?cjc=3m2gkhvy) - home assignments; the deadline is 23:59 Moscow time (GMT+3) the day before the lecture (Monday)
+- [Overleaf Project](https://www.overleaf.com/project/6b11270ff62435af55e5a53f/share#161fa96feee040303ae46496a8e700cd83751e5b2777b8ea) - LaTeX sources of home assignment
+
+## Recommended Literature
+
+You may also see the list of recommended literature:
+
+- [Introduction to Algorithms. Cormen. (RU)](https://disk.yandex.ru/i/CLzI0vEW4W3gXQ) - the book covers all the topics discussed in the course and much more. You may use it as a handbook or an instrument of self-defence.
+- [Algorithms. Dasgupta. (RU)](https://disk.yandex.ru/i/ur9vX1VuXMKeWg) - simpler and shorter book.
+
+## Course Program
+
+| Lecture Topic | Lecture Date | Notes, seminar | Home Assignment |  Deadline  |
+|:-|:-:|:-:|:-:|:-:|
+| What is programming? Basic Python syntax: variables, loops, conditional statements | 01.12.2026 | [seminar](/lectures/01_introduction_to_python/sem_01.ipynb) | [assignment](/home_assignments/ha01/ha01.ipynb) | 10.12.2025 23:59 |
+
