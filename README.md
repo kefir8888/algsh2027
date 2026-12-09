@@ -27,5 +27,6 @@ You may also see the list of recommended literature:
 
 | Lecture Topic | Lecture Date | Notes, seminar | Home Assignment |  Deadline  |
 |:-|:-:|:-:|:-:|:-:|
-| What is programming? Basic Python syntax: variables, loops, conditional statements | 01.12.2026 | [seminar](/lectures/01_introduction_to_python/sem_01.ipynb) | [assignment](/home_assignments/ha01/ha01.ipynb) | 10.12.2025 23:59 |
+| What is programming? Basic Python syntax: variables, loops, conditional statements | 01.12.2026 | [seminar](/lectures/01_introduction_to_python/sem_01.ipynb) | [assignment](/home_assignments/ha01/ha01.ipynb) | 07.12.2026 23:59 |
+| Functions, strings, substring search. Plotting functions. | 08.12.2026 | [seminar](/lectures/02_functions/sem_02.ipynb) | [assignment](/home_assignments/ha02/ha02.ipynb) | 14.12.2026 23:59 |
 
