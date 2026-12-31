@@ -31,4 +31,5 @@ You may also see the list of recommended literature:
 | Functions, strings, substring search. Plotting functions. | 08.12.2026 | [seminar](/lectures/02_functions/sem_02.ipynb) | [assignment](/home_assignments/ha02/ha02.ipynb) | 14.12.2026 23:59 |
 | Numy arrays and image processing | 15.12.2026 | [seminar](/lectures/03_arrays/sem_03.ipynb) | [assignment](/home_assignments/ha03/ha03.ipynb) | 21.12.2026 23:59 |
 | Classes and bouncing circles | 22.12.2026 | [seminar](/lectures/04_classes/sem_04.ipynb) | [assignment](/home_assignments/ha04/ha04.ipynb) | 28.12.2026 23:59 |
+| Asymptotic complexities | 29.12.2026 | [seminar](/lectures/04_asymptotic_complexities/notes_29.12.26.pdf) | [assignment](/home_assignments/ha05/ha05.pdf) | 11.01.2027 23:59 |
 
